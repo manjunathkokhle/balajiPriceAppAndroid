@@ -1,0 +1,37 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.iws
+*.ipr
+/captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Local configuration
+local.properties
+
+# Secrets
+google-services.json
+
+# Logs
+*.log
+
+# Output artifacts
+*.apk
+*.aar
+*.jks
+*.keystore
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+temp_xlsx/
+*.tmp
